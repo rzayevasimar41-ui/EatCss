@@ -1,0 +1,221 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#summer {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#summer .container {
+    width: 70%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#summer .container .head {
+    width: 60%;
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+#summer .container .head span {
+    font-size: 16px;
+    font-weight: 300;
+    line-height: 23px;
+    color: rgb(212, 212, 212);
+}
+
+#summer .container .head h1 {
+    font-size: 56px;
+    font-weight: 300;
+    line-height: 62px;
+    color: black;
+}
+#summer .container .head p {
+    font-size: 20px;
+    font-weight: 300;
+    line-height: 32px;
+    color: rgb(184, 184, 184);
+}
+
+#summer .container .cards {
+    width: 80%;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+#summer .container .cards .card {
+    width: 30%;
+}
+
+#summer .container .cards .card .photo img {
+    width: 100%;
+}
+
+#summer .container .cards .card .info {
+     width: 90%;
+    text-align: center;
+    margin: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+#summer .container .cards .card .info h3{
+    font-size: 24px;
+    font-weight: 700;
+    line-height:35px ;
+}
+#summer .container .cards .card .info p{
+    font-size:16px ;
+    font-weight:400 ;
+    line-height:26px ;
+    color: rgb(184, 184, 184);
+}
+#summer .container .cards .card .info .price p{
+    color: orangered;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 26px;
+}
+#summer .container .cards .card .info .buttons button{
+    border: none;
+    background-color: orangered;
+    color: white;
+    padding: 7px 10px;
+}
+#eatWell {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#eatWell .container {
+    width: 70%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#eatWell .container .head {
+    width: 60%;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+#eatWell .container .head h1 {
+    font-size: 56px;
+    font-weight: 300;
+    line-height: 62px;
+    color: black;
+}
+
+#eatWell .container .head p {
+    font-size: 20px;
+    font-weight: 300;
+    line-height: 32px;
+    color: rgb(184, 184, 184);
+}
+
+#eatWell .container .buttons {
+    width: 95%;
+    gap: 20px;
+    display: flex;
+    justify-content: center;
+    padding: 20px 0;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+#eatWell .container .buttons button {
+    padding: 7px 20px;
+    border: 1px solid;
+
+}
+
+#eatWell .container .body {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+#eatWell .container .body .chicken {
+    width: 48%;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+#eatWell .container .body .chicken .photo {
+    width: 20%;
+    display: flex;
+    justify-content: center;
+    border-radius: 50%;
+    overflow: hidden;
+
+}
+
+#eatWell .container .body .chicken .photo img {
+    width: 100%;
+}
+
+#eatWell .container .body .info {
+    display: flex;
+    width: 75%;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+#eatWell .container .body .info h3 {
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 29px;
+}
+
+#eatWell .container .body .info p {
+    width: 100%;
+}
+
+#eatWell .container .body .info p {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 26px;
+    color: rgb(184, 184, 184);
+}
+
+@media screen and (min-width: 300px) and (max-width: 576px) {
+    #eatWell .container .head {
+        width: 90%;
+    }
+
+    #eatWell .container .body .chicken {
+        width: 97%;
+    }
+
+    #eatWell .container .buttons {
+        display: flex;
+        flex-direction: column;
+    }
+
+}
+
+@media screen and (min-width: 576px) and (max-width: 768px) {
+    #eatWell .container .head {
+        width: 100%;
+    }
+}
+
+@media screen and (min-width: 768px) and (max-width: 991px) {
+    #eatWell .container .head {
+        width: 100%;
+    }
+}
